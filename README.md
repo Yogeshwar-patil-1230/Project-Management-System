@@ -1,7 +1,7 @@
 <<<<<<< HEAD
-# ProjectHub – Full-Stack Project Management System
+# ProjectHub –  Project Management System
 
-A production-grade, full-stack Project Management System built with **React + TypeScript** on the frontend, **Node.js + Express** on the backend, and **PostgreSQL** for relational data persistence.
+A production-grade, full-stack Project Management System built with **React + TypeScript** on the frontend, on the backend, and **PostgreSQL** for relational data persistence.
 
 > **Visual Design Guarantee:** 100% of the existing UI/UX, components, typography, layout, themes, and responsiveness have been preserved exactly as designed. All mock and localStorage handlers have been replaced with real PostgreSQL REST operations.
 
