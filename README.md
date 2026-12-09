@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ProjectHub – Full-Stack Project Management System
 
 A production-grade, full-stack Project Management System built with **React + TypeScript** on the frontend, **Node.js + Express** on the backend, and **PostgreSQL** for relational data persistence.
@@ -157,3 +158,7 @@ projecthub/
 │       └── test_projecthub.py          # Selenium automated UI tests
 └── package.json
 ```
+=======
+# Project-Management-System
+Data-driven Project Management System powered by PostgreSQL . Features relational data modeling, real-time KPI &amp; workload analytics, sprint reporting dashboards, Python Selenium automation, and quantitative latency/concurrency benchmarking.
+>>>>>>> 37f18c187ea6a1e427ce09cfd98742b29a16bc9d
